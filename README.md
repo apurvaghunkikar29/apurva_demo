@@ -120,13 +120,13 @@ I'm **Apurva Ghunkikar**, an MCA student with a Computer Science background and 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=OK1414&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=apurvaghunkikar29&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OK1414&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=OK1414&theme=tokyonight&hide_border=true" width="70%" />
+<img src="https://streak-stats.demolab.com?user=apurvaghunkikar29&theme=tokyonight&hide_border=true" width="70%" />
 
 </div>
 
@@ -138,7 +138,7 @@ I'm **Apurva Ghunkikar**, an MCA student with a Computer Science background and 
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=OK1414&theme=tokyo-night&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=apurvaghunkikar29&theme=tokyo-night&hide_border=true" width="100%" />
 
 </div>
 
@@ -151,11 +151,11 @@ I'm **Apurva Ghunkikar**, an MCA student with a Computer Science background and 
 I'm always interested in connecting with developers, learning new technologies and exploring software development opportunities.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/onkar-kate1414/">
-    <img src="https://img.shields.io/badge/LinkedIn-Onkar%20Kate-blue?style=for-the-badge&logo=linkedin" />
+  <a href="https://www.linkedin.com/feed/foryou">
+    <img src="https://img.shields.io/badge/LinkedIn-Apurva%20Ghunkikar-blue?style=for-the-badge&logo=linkedin" />
   </a>
-  <a href="https://github.com/OK1414">
-    <img src="https://img.shields.io/badge/GitHub-OK1414-black?style=for-the-badge&logo=github" />
+  <a href="https://github.com/apurvaghunkikar29/apurva_demo">
+    <img src="https://img.shields.io/badge/GitHub--black?apurvaghunkikar29style=for-the-badge&logo=github" />
   </a>
 </p>
 
