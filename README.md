@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A2F,50:123B67,100:2563EB&height=190&section=header&text=ONKAR%20KATE&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Software%20Developer%20%7C%20MERN%20Stack%20Developer&descAlignY=58&descSize=17" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A2F,50:123B67,100:2563EB&height=190&section=header&text=Apurva%20Ghunkikar&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Software%20Developer%20%7C%20MERN%20Stack%20Developer&descAlignY=58&descSize=17" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Onkar+Kate+%F0%9F%91%8B;Software+Developer;Building+Web+Applications;Learning+and+Growing+Every+Day" alt="Typing SVG" />
 
